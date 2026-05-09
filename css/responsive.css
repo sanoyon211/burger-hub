@@ -1,0 +1,139 @@
+/* 
+    Burger Hub - Responsive Styles
+    Mobile-First Approach
+*/
+
+/* Tablets (Max 992px) */
+@media screen and (max-width: 992px) {
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .about-wrapper {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .about-image {
+        order: 2;
+    }
+
+    .about-content {
+        order: 1;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-about {
+        grid-column: span 2;
+        margin-bottom: 30px;
+    }
+}
+
+/* Small Tablets & Large Phones (Max 768px) */
+@media screen and (max-width: 768px) {
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .section-title h2 {
+        font-size: 2rem;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+    }
+
+    /* Mobile Menu */
+    .hamburger {
+        display: block;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        height: 100vh;
+        background-color: var(--white);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: var(--transition);
+        box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .nav-links li a {
+        color: var(--text-color);
+        font-size: 1.5rem;
+    }
+
+    header:not(.sticky) .hamburger i {
+        color: var(--white);
+    }
+
+    header.sticky .hamburger i {
+        color: var(--text-color);
+    }
+
+    .contact-wrapper {
+        flex-direction: column;
+    }
+}
+
+/* Phones (Max 576px) */
+@media screen and (max-width: 576px) {
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-btns .btn {
+        width: 100%;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-about {
+        grid-column: span 1;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form .btn {
+        width: 100%;
+    }
+}
+
+/* Extra Small Phones (Max 320px) */
+@media screen and (max-width: 320px) {
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+}

@@ -391,3 +391,50 @@ header.sticky .logo, header.sticky .nav-links li a, header.sticky .nav-extras i 
     padding: 8px 20px;
     font-size: 0.9rem;
 }
+
+/* About Section */
+.about-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-image {
+    flex: 1;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+.about-content p {
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.about-features {
+    margin-top: 30px;
+}
+
+.about-features li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.about-features i {
+    color: var(--secondary-color);
+    font-size: 1.2rem;
+}
